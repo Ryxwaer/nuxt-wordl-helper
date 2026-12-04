@@ -193,3 +193,12 @@ then-#1 competitor (miguelroquefernandes.com), whose title omits WOTD.
 Results are biased toward the current week's theme pool, so a generic Wordle
 player would get worse answers. Keywords and schema stay Binance-specific
 for the same reason.
+
+### Docker builds on Node 24 so the lockfile's npm major matches dev
+*2026-12-04*
+
+A lockfile written by npm 11 fails `npm ci` on npm 10 with "Missing: ...
+from lock file" for nested entries npm 11 hoists. This broke deploys twice
+(b8c1d0e, c6383a8) while the image was `node:22-slim` (npm 10). The image is
+now `node:24-slim` (npm 11), the same major as local dev. If dev moves to a
+new npm major, move the image with it.
