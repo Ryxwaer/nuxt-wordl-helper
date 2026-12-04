@@ -23,16 +23,13 @@ export default defineNuxtConfig({
   scripts: {
     registry: {
       cloudflareWebAnalytics: {
-        token: '4d5de9c91e9f466e843d81b9daaef673'
+        token: '4d5de9c91e9f466e843d81b9daaef673',
+        trigger: 'client',
       }
     },
   },
 
   css: ['~/assets/css/main.css'],
-
-  future: {
-    compatibilityVersion: 4
-  },
 
   compatibilityDate: '2024-11-27',
 
