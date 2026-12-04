@@ -202,3 +202,12 @@ from lock file" for nested entries npm 11 hoists. This broke deploys twice
 (b8c1d0e, c6383a8) while the image was `node:22-slim` (npm 10). The image is
 now `node:24-slim` (npm 11), the same major as local dev. If dev moves to a
 new npm major, move the image with it.
+
+### `h3` is a direct dependency, pinned to v1
+*2026-12-04*
+
+Nitro 2 auto-imports `getQuery` and friends from whichever `h3` sits at the
+root of `node_modules`. The eslint config inspector depends on `h3@2`, and
+on a fresh lockfile npm hoisted that copy to the root, so every API route
+reading the query string threw `Invalid URL`. Declaring `h3@^1` pins the
+root copy. Drop the pin only when moving to a Nitro that is built on h3 v2.
