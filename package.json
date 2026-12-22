@@ -18,8 +18,9 @@
     "@nuxtjs/sitemap": "^8.0.11",
     "apexcharts": "^5.10.5",
     "geoip-country": "^5.0.202505022342",
+    "h3": "^1.15.11",
     "mongodb": "^6.15.0",
-    "nuxt": "^3.16.1",
+    "nuxt": "^3.21.11",
     "ohash": "^2.0.12",
     "vue3-apexcharts": "^1.11.1"
   },
