@@ -13,15 +13,14 @@
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.32",
-    "@iconify-json/simple-icons": "^1.2.29",
     "@nuxt/scripts": "^0.13.2",
     "@nuxt/ui": "^3.0.1",
     "@nuxtjs/sitemap": "^8.0.11",
-    "@unhead/vue": "^2.0.5",
     "apexcharts": "^5.10.5",
     "geoip-country": "^5.0.202505022342",
     "mongodb": "^6.15.0",
     "nuxt": "^3.16.1",
+    "ohash": "^2.0.12",
     "vue3-apexcharts": "^1.11.1"
   },
   "devDependencies": {
