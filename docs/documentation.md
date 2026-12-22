@@ -211,3 +211,12 @@ root of `node_modules`. The eslint config inspector depends on `h3@2`, and
 on a fresh lockfile npm hoisted that copy to the root, so every API route
 reading the query string threw `Invalid URL`. Declaring `h3@^1` pins the
 root copy. Drop the pin only when moving to a Nitro that is built on h3 v2.
+
+### Cloudflare Web Analytics needs an explicit `trigger`
+*2026-12-04*
+
+Since `@nuxt/scripts` 1.x, a registry entry with only its config registers
+the script without loading it. Without `trigger: 'client'` the beacon
+silently stops and Cloudflare shows no traffic. 1.x also serves
+`beacon.min.js` from our own origin instead of `static.cloudflareinsights.com`;
+the RUM reports still go to `cloudflareinsights.com`.
